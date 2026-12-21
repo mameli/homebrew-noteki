@@ -1,6 +1,6 @@
 cask "noteki" do
-  version "0.4.7"
-  sha256 "3f54bf1a3593ebeba4a06569cca3f9d74e5e68f8a8aba2c0b983235719547318"
+  version "0.4.8"
+  sha256 "6c163a26476d72bc14a4e90cb09daaf4ae3b22ce175f615f3025cfcada1a25d4"
 
   url "https://github.com/mameli/Noteki/releases/download/v#{version}/Noteki-#{version}.dmg"
   name "Noteki"
